@@ -93,7 +93,7 @@ Model responses were never edited. No case was removed after seeing results.
 1. **First version (1–5 relations):** an earlier version of this experiment used chains of 1–5 relations with the same three models. Both gpt-oss models scored 98–100%, so the test was too easy for them. After seeing those results, the chains were extended to 10 relations and a new set of 50 cases was generated. The first version is kept complete in `archive/hops_1-5/`. Its results are not mixed with the ones below.
 2. **Pilot:** 10 cases, one per relation count, in both languages. A smaller model, `allam-2-7b`, was also tried here. 9 of its 10 Turkish answers did not follow the answer format, so it was dropped before the full run (`archive/pilot_allam-2-7b/`) and gpt-oss-120b was kept. The other three models gave no invalid answers.
 3. **Full run:** after the pilot the cases, prompts, settings and scoring rule were fixed. All 50 cases × 3 models × 2 languages = 300 requests were run. All raw responses are in `results/raw/full/`.
-4. **Repeat:** the pilot and the full run were carried out twice with the same cases and settings. The AI assistant made the first run on 2026-12-11 (`archive/hops_1-10_first_run/`). We repeated both from scratch on 2026-12-12 (`results/`). This report uses our run, and Section 4.6 compares the two. The `allam-2-7b` pilot was part of the first run only.
+4. **Repeat:** the pilot and the full run were carried out twice with the same cases and settings. The first run made on 2026-12-11 (`archive/hops_1-10_first_run/`). We repeated both from scratch on 2026-12-12 (`results/`). This report uses our run, and Section 4.6 compares the two. The `allam-2-7b` pilot was part of the first run only.
 
 ## 4. Results
 
